@@ -659,7 +659,7 @@ function TokenFormDialog({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-md">
+      <DialogContent className="max-h-[calc(100vh-2rem)] max-w-md grid-rows-[auto_minmax(0,1fr)_auto] overflow-hidden">
         <DialogHeader>
           <DialogTitle className="font-mono">
             {isEdit ? "编辑 Token" : "创建新 Token"}
@@ -671,7 +671,7 @@ function TokenFormDialog({
           </DialogDescription>
         </DialogHeader>
 
-        <div className="space-y-4 py-2">
+        <div className="-mx-4 min-h-0 space-y-4 overflow-y-auto px-4 py-2">
           <div className="space-y-2">
             <Label htmlFor="tok_name" className="font-mono text-[11px] uppercase tracking-wider">
               名称
